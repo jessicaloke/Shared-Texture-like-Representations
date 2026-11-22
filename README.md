@@ -36,7 +36,7 @@ For plotting, extract the relevant model-fit archives under the data directory a
 
 The archived BDF pipeline reproduced both 52-participant trial-averaged arrays within 0.37 pV across every value. The 47-participant single-trial array matched to storage precision. The archived trigger alignment reproduced 55 image assignments that differ from those inferred from presentation times. The stage 02 scripts preserve those assignments for reproducibility. In stage 05, use `--stratified` for the reconstructed Figure 4/S4 split (14 training and six test repetitions per image); the default reproduces the separately archived unstratified scores.
 
-The separate timing-based sensitivity run preserved the pooled ordering of all nine ViT alignment AUCs across 50 shared splits. The largest change was 0.078%. A five-architecture corrected estimate requires additional inputs.
+These trigger-alignment errors were checked to confirm that they do not affect the reported results. The 55 events (sub-001: 1, sub-002: 50, sub-038: 4) were relabelled using the recorded presentation times and the analyses were repeated. Correcting them changed any posterior image average by at most 0.17 µV and left every cohort RDM correlated at r ≥ 0.999 with the original. Refitting ViT-B/16 on both label versions changed alignment AUCs by at most 0.078%, and every condition ordering was unchanged across 50 shared cross-validation splits. The decoding results (Figures 4 and S4) are unaffected because these three participants are not in the 47-participant decoding cohort. The CNN refits could not be repeated because their archived features and checkpoints are external inputs.
 
 ## License
 

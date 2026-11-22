@@ -1,0 +1,18 @@
+# Study data and generated outputs live outside the repository (see README)
+*.npy
+*.npz
+*.fif
+*.bdf
+*.pkl
+*.tar.gz
+raw_eeg/
+behav/
+preprocessed_eeg/
+derivatives/
+model_fits*/
+THINGS_test/
+
+# Python / Jupyter / OS
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

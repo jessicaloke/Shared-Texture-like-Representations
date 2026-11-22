@@ -1,0 +1,959 @@
+﻿<?xml version="1.0" ?>
+<PsychoPy2experiment encoding="utf-8" version="2022.2.5">
+  <Settings>
+    <Param val="use prefs" valType="str" updates="None" name="Audio latency priority"/>
+    <Param val="use prefs" valType="str" updates="None" name="Audio lib"/>
+    <Param val="" valType="str" updates="None" name="Completed URL"/>
+    <Param val="auto" valType="str" updates="None" name="Data file delimiter"/>
+    <Param val="expInfo['participant']" valType="code" updates="None" name="Data filename"/>
+    <Param val="True" valType="bool" updates="None" name="Enable Escape"/>
+    <Param val="" valType="str" updates="None" name="End Message"/>
+    <Param val="{'participant': 'sub-0'}" valType="code" updates="None" name="Experiment info"/>
+    <Param val="True" valType="bool" updates="None" name="Force stereo"/>
+    <Param val="True" valType="bool" updates="None" name="Full-screen window"/>
+    <Param val="" valType="str" updates="None" name="HTML path"/>
+    <Param val="" valType="str" updates="None" name="Incomplete URL"/>
+    <Param val="testMonitor" valType="str" updates="None" name="Monitor"/>
+    <Param val="[]" valType="list" updates="None" name="Resources"/>
+    <Param val="False" valType="bool" updates="None" name="Save csv file"/>
+    <Param val="False" valType="bool" updates="None" name="Save excel file"/>
+    <Param val="False" valType="bool" updates="None" name="Save hdf5 file"/>
+    <Param val="True" valType="bool" updates="None" name="Save log file"/>
+    <Param val="True" valType="bool" updates="None" name="Save psydat file"/>
+    <Param val="True" valType="bool" updates="None" name="Save wide csv file"/>
+    <Param val="1" valType="num" updates="None" name="Screen"/>
+    <Param val="True" valType="bool" updates="None" name="Show info dlg"/>
+    <Param val="False" valType="bool" updates="None" name="Show mouse"/>
+    <Param val="height" valType="str" updates="None" name="Units"/>
+    <Param val="" valType="str" updates="None" name="Use version"/>
+    <Param val="[1920, 1080]" valType="list" updates="None" name="Window size (pixels)"/>
+    <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+    <Param val="" valType="str" updates="None" name="backgroundImg"/>
+    <Param val="avg" valType="str" updates="None" name="blendMode"/>
+    <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+    <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+    <Param val="100.1.1.1" valType="str" updates="None" name="elAddress"/>
+    <Param val="FILTER_LEVEL_2" valType="str" updates="None" name="elDataFiltering"/>
+    <Param val="FILTER_LEVEL_OFF" valType="str" updates="None" name="elLiveFiltering"/>
+    <Param val="EYELINK 1000 DESKTOP" valType="str" updates="None" name="elModel"/>
+    <Param val="ELLIPSE_FIT" valType="str" updates="None" name="elPupilAlgorithm"/>
+    <Param val="PUPIL_AREA" valType="str" updates="None" name="elPupilMeasure"/>
+    <Param val="1000" valType="num" updates="None" name="elSampleRate"/>
+    <Param val="False" valType="bool" updates="None" name="elSimMode"/>
+    <Param val="RIGHT_EYE" valType="str" updates="None" name="elTrackEyes"/>
+    <Param val="PUPIL_CR_TRACKING" valType="str" updates="None" name="elTrackingMode"/>
+    <Param val="visual_processing_eeg" valType="str" updates="None" name="expName"/>
+    <Param val="on Sync" valType="str" updates="None" name="exportHTML"/>
+    <Param val="None" valType="str" updates="None" name="eyetracker"/>
+    <Param val="127.0.0.1" valType="str" updates="None" name="gpAddress"/>
+    <Param val="4242" valType="num" updates="None" name="gpPort"/>
+    <Param val="ioHub" valType="str" updates="None" name="keyboardBackend"/>
+    <Param val="exp" valType="code" updates="None" name="logging level"/>
+    <Param val="('MIDDLE_BUTTON',)" valType="list" updates="None" name="mgBlink"/>
+    <Param val="CONTINUOUS" valType="str" updates="None" name="mgMove"/>
+    <Param val="0.5" valType="num" updates="None" name="mgSaccade"/>
+    <Param val="0.6" valType="num" updates="None" name="plConfidenceThreshold"/>
+    <Param val="True" valType="bool" updates="None" name="plPupilCaptureRecordingEnabled"/>
+    <Param val="" valType="str" updates="None" name="plPupilCaptureRecordingLocation"/>
+    <Param val="127.0.0.1" valType="str" updates="None" name="plPupilRemoteAddress"/>
+    <Param val="50020" valType="num" updates="None" name="plPupilRemotePort"/>
+    <Param val="1000" valType="num" updates="None" name="plPupilRemoteTimeoutMs"/>
+    <Param val="False" valType="bool" updates="None" name="plPupillometryOnly"/>
+    <Param val="psychopy_iohub_surface" valType="str" updates="None" name="plSurfaceName"/>
+    <Param val="" valType="str" updates="None" name="tbLicenseFile"/>
+    <Param val="" valType="str" updates="None" name="tbModel"/>
+    <Param val="60" valType="num" updates="None" name="tbSampleRate"/>
+    <Param val="" valType="str" updates="None" name="tbSerialNo"/>
+    <Param val="pyglet" valType="str" updates="None" name="winBackend"/>
+  </Settings>
+  <Routines>
+    <Routine name="trial">
+      <CodeComponent name="hide_mouse_trial">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="psychoJS.window.mouseVisible = false;&amp;#10;win.mouseVisible = False&amp;#10;" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="win.mouseVisible = False&amp;#10;" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="win.mouseVisible = False&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Py" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="hide_mouse_trial" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <CodeComponent name="oddball_trials">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="fixation_colour = &quot;white&quot; # so that first trial is not oddball&amp;#10;key_resp_time = 0.2&amp;#10;beep_duration = 0.1&amp;#10;beep_volume = 0" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="fixation_colour = np.random.choice([1, 0.85], 1, {&quot;p&quot;: [0.8, 0.2]});&amp;#10;if ((fixation_colour === 1)) {&amp;#10;    fixation_colour = np.push(fixation_colour, [1, 1]);&amp;#10;} else {&amp;#10;    fixation_colour = np.push(fixation_colour, [0, 0]);&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="fixation_colour = cross_colour()&amp;#10;fixation_duration = 0.1&amp;#10;accuracy = 99&amp;#10;beep_onset = 0&amp;#10;key_resp_time = 0.2&amp;#10;beep_volume = 0&amp;#10;beep_trigger = 8&amp;#10;condition = recording_conditions()&amp;#10;trial_type = recording_trial_type()&amp;#10;&amp;#10;if fixation_colour[0] != [1]:&amp;#10;    not_displayed = np.append(not_displayed, image_this_trial)&amp;#10;    image_trial.setImage(None)&amp;#10;    fixation_duration = 1&amp;#10;    key_resp_time = 1&amp;#10;    beep_onset = 0.75&amp;#10;&amp;#10;trial_number = trial_number + 1&amp;#10;" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Py" valType="str" updates="None" name="Code Type"/>
+        <Param val="if fixation_colour[0] != [1]:&amp;#10;    if frameN &gt; 45:&amp;#10;            beep_volume = 3" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="trials.addData(&quot;fixation_colour&quot;, fixation_colour);&amp;#10;" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="if fixation_colour[0] != [1]: # oddball trials&amp;#10;    if key_resp_trial.keys == &quot;space&quot;: # did they respond?&amp;#10;        accuracy = 1&amp;#10;    else:&amp;#10;        accuracy = 0&amp;#10;&amp;#10;trials.addData('trial_type', trial_type)&amp;#10;trials.addData('accuracy', accuracy)&amp;#10;trials.addData(&quot;condition&quot;, condition)&amp;#10;trials.addData('fixation_colour', fixation_colour)&amp;#10;trials.addData('beep_volume', beep_volume)&amp;#10;&amp;#10;" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="oddball_trials" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <PolygonComponent name="fixation_trial">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="$fixation_colour" valType="color" updates="set every repeat" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="$fixation_colour" valType="color" updates="set every repeat" name="lineColor"/>
+        <Param val="0.25" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="fixation_trial" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="cross" valType="str" updates="None" name="shape"/>
+        <Param val="(0.05, 0.05)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="$fixation_duration" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <ImageComponent name="image_trial">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="$image_this_trial" valType="file" updates="set every repeat" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="image_trial" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.5, 0.5)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.1" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.1" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+      </ImageComponent>
+      <KeyboardComponent name="key_resp_trial">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="'space'" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_trial" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="$fixation_duration" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+      <SoundComponent name="beep_trial">
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="hamming"/>
+        <Param val="beep_trial" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="A" valType="str" updates="constant" name="sound"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="$beep_onset" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="$beep_duration" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+        <Param val="beep_volume" valType="num" updates="set every frame" name="volume"/>
+      </SoundComponent>
+      <ParallelOutComponent name="image_trial_p_port">
+        <Param val="0x4050" valType="str" updates="None" name="address"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="image_trial_p_port" valType="code" updates="None" name="name"/>
+        <Param val="EIO" valType="str" updates="None" name="register"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="condition" valType="code" updates="None" name="startData"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.1" valType="code" updates="None" name="startVal"/>
+        <Param val="" valType="code" updates="None" name="stopData"/>
+        <Param val="duration (frames)" valType="str" updates="None" name="stopType"/>
+        <Param val="1" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreen"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+      </ParallelOutComponent>
+    </Routine>
+    <Routine name="longerBreak">
+      <TextComponent name="longerBreakText">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Open Sans" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="longerBreakText" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="75" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="endLongBreak">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="endLongBreak" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="75" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+      <CodeComponent name="align_text">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="block_number += 1;&amp;#10;longerBreakText.alignText = &quot;left&quot;;&amp;#10;longerBreakText.text = `You’re doing great! You may now take a longer break before the next block begins.&amp;#10;&amp;#10;You've completed ${block_number} blocks out of 20.&amp;#10;&amp;#10;Press the button if you’re ready to start. Otherwise it will start automatically after 90 seconds.&amp;#10;&amp;#10;As usual, the countdown will start 15 seconds before the sequence begins.&amp;#10;&amp;#10;Good luck!`&amp;#10;;&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="block_number+=1&amp;#10;&amp;#10;longerBreakText.alignText = &quot;left&quot;&amp;#10;&amp;#10;longerBreakText.text = f&quot;You’re doing great! You may now take a longer break before the next block begins. \n \nYou've completed {block_number} blocks out of 20. \n \nPress the button if you’re ready to start. Otherwise it will start automatically after 90 seconds. \n \nAs usual, the countdown will start 15 seconds before the sequence begins.\n \nGood luck!&quot;" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="align_text" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="afterPractice">
+      <TextComponent name="after_practice_text">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Open Sans" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="after_practice_text" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="120" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Well done for completing the practice block." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_start_exp">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_start_exp" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="120" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+      <CodeComponent name="align_text_center">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="after_practice_text.alignText = &quot;center&quot;" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="after_practice_text.alignText = &quot;left&quot;;&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Py" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="align_text_center" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="introScreen">
+      <TextComponent name="welcome_text">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Open Sans" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.035" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="welcome_text" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="60" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Dear participant,&amp;#10;&amp;#10;Thank you for participating in our study on visual processing. During this experiment, you will be presented with multiple series of images. You are asked to fixate your gaze on area of the fixation cross. When the cross turns pink, you must respond via button press.&amp;#10;&amp;#10;During the experiment, please try not to move too much or to blink during sequences. There are breaks at the end of every sequence (every 25 seconds) where you can blink or rest your eyes.&amp;#10;&amp;#10;You will first start with a practice block. Please press the button when you are ready to begin.&amp;#10;" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="intro_screen_start_practice">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="intro_screen_start_practice" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="60" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+      <CodeComponent name="align_welcome_text_left">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="welcome_text.alignText = &quot;left&quot;" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="welcome_text.alignText = &quot;left&quot;;&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Py" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="align_welcome_text_left" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <CodeComponent name="functions">
+        <Param val="def cross_colour():&amp;#10;    fixation_colour = np.random.choice([1, 0.85], 1,  p = [0.97, 0.03])# p = [0.9875, 0.0125])&amp;#10;    if fixation_colour == 1:&amp;#10;        fixation_colour = np.append(fixation_colour, [1, 1])&amp;#10;    else:&amp;#10;        fixation_colour = np.append(fixation_colour, [0, 0])&amp;#10;    return fixation_colour&amp;#10;    &amp;#10;def recording_conditions():&amp;#10;  if fixation_colour[0] == 1 or fixation_colour == &quot;white&quot;:&amp;#10;      if image_this_trial[-11:-4] == &quot;texture&quot;:&amp;#10;        condition = 1 # texture&amp;#10;      &amp;#10;      elif image_this_trial[-12:-4] == &quot;original&quot;:&amp;#10;        condition = 2 # original&amp;#10;        &amp;#10;      elif image_this_trial[-6:-4] == &quot;fg&quot;:&amp;#10;        condition = 3 # object&amp;#10;        &amp;#10;  else:&amp;#10;    condition = 4 # oddball&amp;#10;  &amp;#10;  return condition&amp;#10;&amp;#10;def recording_trial_type():&amp;#10;  if fixation_colour[0] == 1 or fixation_colour == &quot;white&quot;:&amp;#10;      trial_type = &quot;experiment&quot;&amp;#10;  else:&amp;#10;    trial_type = &quot;catch&quot;&amp;#10;&amp;#10;  return trial_type" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="function cross_colour() {&amp;#10;    var fixation_colour;&amp;#10;    fixation_colour = np.random.choice([1, 0.85], 1, {&quot;p&quot;: [0.97, 0.03]});&amp;#10;    if ((fixation_colour === 1)) {&amp;#10;        fixation_colour = np.push(fixation_colour, [1, 1]);&amp;#10;    } else {&amp;#10;        fixation_colour = np.push(fixation_colour, [0, 0]);&amp;#10;    }&amp;#10;    return fixation_colour;&amp;#10;}&amp;#10;function recording_conditions() {&amp;#10;    var condition;&amp;#10;    if (((fixation_colour[0] === 1) || (fixation_colour === &quot;white&quot;))) {&amp;#10;        if ((image_this_trial.slice((- 11), (- 4)) === &quot;texture&quot;)) {&amp;#10;            condition = 1;&amp;#10;        } else {&amp;#10;            if ((image_this_trial.slice((- 12), (- 4)) === &quot;original&quot;)) {&amp;#10;                condition = 2;&amp;#10;            } else {&amp;#10;                if ((image_this_trial.slice((- 6), (- 4)) === &quot;fg&quot;)) {&amp;#10;                    condition = 3;&amp;#10;                }&amp;#10;            }&amp;#10;        }&amp;#10;    } else {&amp;#10;        condition = 4;&amp;#10;    }&amp;#10;    return condition;&amp;#10;}&amp;#10;function recording_trial_type() {&amp;#10;    var trial_type;&amp;#10;    if (((fixation_colour[0] === 1) || (fixation_colour === &quot;white&quot;))) {&amp;#10;        trial_type = &quot;experiment&quot;;&amp;#10;    } else {&amp;#10;        trial_type = &quot;catch&quot;;&amp;#10;    }&amp;#10;    return trial_type;&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="functions" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <ParallelOutComponent name="intro_p_port">
+        <Param val="0x4050" valType="str" updates="None" name="address"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="intro_p_port" valType="code" updates="None" name="name"/>
+        <Param val="EIO" valType="str" updates="None" name="register"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="5" valType="code" updates="None" name="startData"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="" valType="code" updates="None" name="stopData"/>
+        <Param val="duration (frames)" valType="str" updates="None" name="stopType"/>
+        <Param val="1" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreen"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+      </ParallelOutComponent>
+    </Routine>
+    <Routine name="goodbyeScreen">
+      <TextComponent name="end_text">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Open Sans" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="end_text" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="30" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Thank you for your participation! The researcher will be with you in a moment." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <CodeComponent name="code_2">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="end_text.alignText = &quot;left&quot;" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="end_text.alignText = &quot;left&quot;;&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Py" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="code_2" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <KeyboardComponent name="endExperiment">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="endExperiment" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="30" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="startSequence">
+      <TextComponent name="startingSequence">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Open Sans" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="startingSequence" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0.1)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="1" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="You are about to view a sequence.&amp;#10;&amp;#10;Press the button when you’re ready to start. Otherwise it will start automatically after 15 seconds.&amp;#10;&amp;#10;Good luck!" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <TextComponent name="countingDown_to_sequence">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Open Sans" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.1" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="countingDown_to_sequence" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, -0.15)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="1.0" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$countdownSeconds" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp_start_sequence">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_start_sequence" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="1" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+      <CodeComponent name="press_to_end_countdown">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="if key_resp_start_sequence.keys == &quot;space&quot;:&amp;#10;    countdown.finished = True" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="if ((key_resp_start_sequence.keys === &quot;space&quot;)) {&amp;#10;    countdown.finished = true;&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="press_to_end_countdown" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="selectingImagesThisSequence">
+      <CodeComponent name="selecting_images_this_sequence">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="startingSequence.alignText = &quot;left&quot;&amp;#10;" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="startingSequence.alignText = &quot;left&quot;;&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="trial_number = 0;&amp;#10;not_displayed = np.array([]);&amp;#10;not_displayed_nreps = 1;&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="trial_number = 0&amp;#10;not_displayed = np.array([])&amp;#10;not_displayed_nreps = 1" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="selectedRows = np.random.choice(fullList, 120, {&quot;replace&quot;: false});&amp;#10;keeping_track = selectedRows;&amp;#10;fullList = np.setdiff1d(fullList, selectedRows);&amp;#10;" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="selectedRows = np.random.choice(fullList, 120, replace = False)&amp;#10;keeping_track = selectedRows&amp;#10;fullList = np.setdiff1d(fullList, selectedRows)" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="selecting_images_this_sequence" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="practice_trial">
+      <CodeComponent name="hide_mouse_practice">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="psychoJS.window.mouseVisible = false;&amp;#10;win.mouseVisible = False&amp;#10;" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="win.mouseVisible = False&amp;#10;" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="win.mouseVisible = False&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Py" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="hide_mouse_practice" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <CodeComponent name="oddball_practice">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="fixation_colour = &quot;white&quot; # so that first trial is not oddball&amp;#10;key_resp_time = 0.2&amp;#10;beep_duration = 0.1&amp;#10;beep_volume = 0" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="fixation_colour = np.random.choice([1, 0.85], 1, {&quot;p&quot;: [0.8, 0.2]});&amp;#10;if ((fixation_colour === 1)) {&amp;#10;    fixation_colour = np.push(fixation_colour, [1, 1]);&amp;#10;} else {&amp;#10;    fixation_colour = np.push(fixation_colour, [0, 0]);&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="fixation_colour = cross_colour()&amp;#10;fixation_duration = 0.1&amp;#10;accuracy = 99&amp;#10;beep_onset = 0&amp;#10;key_resp_time = 0.2&amp;#10;beep_volume = 0&amp;#10;condition = recording_conditions()&amp;#10;trial_type = recording_trial_type()&amp;#10;#key_resp_trigger = 10&amp;#10;&amp;#10;if fixation_colour[0] != [1]:&amp;#10;    fixation_trigger = 7&amp;#10;    image_practice.setImage(None)&amp;#10;    fixation_duration = 1&amp;#10;    key_resp_time = 1&amp;#10;    beep_onset = 0.75" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Py" valType="str" updates="None" name="Code Type"/>
+        <Param val="if fixation_colour[0] != [1]:&amp;#10;    if frameN &gt; 45:&amp;#10;            beep_volume = 3" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="if fixation_colour[0] != [1]:&amp;#10;    image.setImage(None)&amp;#10;    fixation_duration = 1&amp;#10;    if key_resp.keys != &quot;space&quot;:&amp;#10;        beep_onset = 1&amp;#10;        beep_duration = 0.2&amp;#10;        beep_volume = 3" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="trials.addData(&quot;fixation_colour&quot;, fixation_colour);&amp;#10;" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="if fixation_colour[0] != [1]: # oddball trials&amp;#10;    if key_resp_practice.keys == &quot;space&quot;: # did they respond?&amp;#10;        accuracy = 1&amp;#10;    else:&amp;#10;        accuracy = 0&amp;#10;        &amp;#10;trialsPracticeSequence.addData('stimuli_name', image_this_trial)&amp;#10;trialsPracticeSequence.addData('trial_type', trial_type)&amp;#10;trialsPracticeSequence.addData('accuracy', accuracy)&amp;#10;trialsPracticeSequence.addData('fixation_colour', fixation_colour)&amp;#10;trialsPracticeSequence.addData('beep_onset', beep_onset)&amp;#10;&amp;#10;" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="oddball_practice" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <PolygonComponent name="fixation_practice">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="$fixation_colour" valType="color" updates="set every repeat" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="$fixation_colour" valType="color" updates="set every repeat" name="lineColor"/>
+        <Param val="0.25" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="fixation_practice" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="cross" valType="str" updates="None" name="shape"/>
+        <Param val="(0.05, 0.05)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="$fixation_duration" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <ImageComponent name="image_practice">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="$image_this_trial" valType="file" updates="set every repeat" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="image_practice" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.5, 0.5)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.1" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.1" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+      </ImageComponent>
+      <KeyboardComponent name="key_resp_practice">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp_practice" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="$key_resp_time" valType="code" updates="constant" name="stopVal"/>
+        <Param val="last key" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+      <SoundComponent name="beep_practice">
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="hamming"/>
+        <Param val="beep_practice" valType="code" updates="None" name="name"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="A" valType="str" updates="constant" name="sound"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="$beep_onset" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="$beep_duration" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+        <Param val="beep_volume" valType="num" updates="set every frame" name="volume"/>
+      </SoundComponent>
+    </Routine>
+    <Routine name="startBlock">
+      <CodeComponent name="creating_sample_list">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="block_number = 0" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="block_number = 0;&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="fullList = np.arange(0, 600, 1);&amp;#10;console.log(&quot;---------------------&quot;);&amp;#10;console.log(&quot;Starting block&quot;, (block_number + 1), &quot;of 20&quot;);&amp;#10;console.log(&quot;---------------------&quot;);&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="fullList = np.arange(0,600,1)&amp;#10;print(&quot;---------------------&quot;)&amp;#10;print(&quot;Starting block&quot;, block_number+1, &quot;of 20&quot;)&amp;#10;print(&quot;---------------------&quot;)&amp;#10;" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="creating_sample_list" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="not_displayed_trial">
+      <CodeComponent name="hide_mouse_trial_2">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="psychoJS.window.mouseVisible = false;&amp;#10;win.mouseVisible = False&amp;#10;" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="win.mouseVisible = False&amp;#10;" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="win.mouseVisible = False&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Py" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="hide_mouse_trial_2" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <CodeComponent name="oddball_trials_2">
+        <Param val="import os" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="fixation_colour = &quot;white&quot;&amp;#10;key_resp_time = 0.2&amp;#10;beep_duration = 0.1&amp;#10;beep_volume = 0" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="fixation_colour = np.random.choice([1, 0.85], 1, {&quot;p&quot;: [0.8, 0.2]});&amp;#10;if ((fixation_colour === 1)) {&amp;#10;    fixation_colour = np.push(fixation_colour, [1, 1]);&amp;#10;} else {&amp;#10;    fixation_colour = np.push(fixation_colour, [0, 0]);&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="fixation_colour = &quot;white&quot; # no catch trials&amp;#10;fixation_duration = 0.1&amp;#10;accuracy = 99&amp;#10;beep_onset = 0&amp;#10;key_resp_time = 0.2&amp;#10;beep_volume = 0&amp;#10;&amp;#10;for image in not_displayed:&amp;#10;    image_path = os.path.abspath(not_displayed[trial_number])&amp;#10;    image_this_trial = not_displayed[trial_number]&amp;#10;condition = recording_conditions()&amp;#10;trial_type = recording_trial_type()" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Py" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="trials.addData(&quot;fixation_colour&quot;, fixation_colour);&amp;#10;" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="trial_number += 1&amp;#10;&amp;#10;trials.addData('image_this_trial', image_this_trial)&amp;#10;trials.addData('trial_type', trial_type)&amp;#10;trials.addData('accuracy', accuracy)&amp;#10;trials.addData(&quot;condition&quot;, condition)&amp;#10;trials.addData('fixation_colour', fixation_colour)&amp;#10;trials.addData('beep_volume', beep_volume)&amp;#10;&amp;#10;" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="oddball_trials_2" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <PolygonComponent name="fixation_trial_2">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="white" valType="color" updates="set every repeat" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="white" valType="color" updates="set every repeat" name="lineColor"/>
+        <Param val="0.25" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="fixation_trial_2" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="cross" valType="str" updates="None" name="shape"/>
+        <Param val="(0.05, 0.05)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.1" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <ImageComponent name="image_trial_2">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="$image_path" valType="file" updates="set every repeat" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="image_trial_2" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.5, 0.5)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.1" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="0.1" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+      </ImageComponent>
+      <ParallelOutComponent name="image_trial_p_port_2">
+        <Param val="0x4050" valType="str" updates="None" name="address"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="image_trial_p_port_2" valType="code" updates="None" name="name"/>
+        <Param val="EIO" valType="str" updates="None" name="register"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="condition" valType="code" updates="None" name="startData"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.1" valType="code" updates="None" name="startVal"/>
+        <Param val="" valType="code" updates="None" name="stopData"/>
+        <Param val="duration (frames)" valType="str" updates="None" name="stopType"/>
+        <Param val="1" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreen"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+      </ParallelOutComponent>
+    </Routine>
+    <Routine name="any_not_displayed">
+      <CodeComponent name="code">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="if ((not_displayed.length &gt; 0)) {&amp;#10;    not_displayed_nreps = 1;&amp;#10;} else {&amp;#10;    not_displayed_nreps = 0;&amp;#10;}&amp;#10;console.log(not_displayed);&amp;#10;trial_number = 0;&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="#not_displayed = np.array(['stimuli/graffiti_17s_fg.jpg', 'stimuli/penguin_14s_texture.jpg', 'stimuli/bobsled_14s_original.jpg', 'stimuli/cufflink_16s_texture.jpg', 'stimuli/hairbrush_13s_fg.jpg'])&amp;#10;if len(not_displayed) &gt; 0:&amp;#10;    not_displayed_nreps = 1&amp;#10;else:&amp;#10;    not_displayed_nreps = 0&amp;#10;&amp;#10;#not_displayed = not_displayed + 1&amp;#10;print(not_displayed)&amp;#10;trial_number = 0&amp;#10;&amp;#10;" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="code" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+  </Routines>
+  <Flow>
+    <Routine name="introScreen"/>
+    <LoopInitiator loopType="TrialHandler" name="trialsPracticeSequence">
+      <Param name="Selected rows" updates="None" val="1:120" valType="str"/>
+      <Param name="conditions" updates="None" val="[{'image_this_trial': 'stimuli/practice_stimuli/pickax_05s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/cheetah_05s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/dragonfly_01b_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/snowshoe_04s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/creme_brulee_01b_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/flamingo_05s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/hummingbird_01b_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/turkey_01s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/coconut_01b_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/pigeon_05s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/laundry_basket_12s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/caterpillar_03s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/pear_01b_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/lampshade_05s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/submarine_09s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/bug_08s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/bush_07s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/manatee_05s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/eel_02s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/cruise_ship_03s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/balance_beam_04s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/slide_04s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/coffeemaker_13s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/batter_01b_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/cd_player_02s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/muff_12s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/jukebox_01n_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/wheelchair_02s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/chaps_18s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/wheat_05n_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/tape_recorder_01b_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/glove_11s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/meatloaf_12s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/recorder_14s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/manatee_05s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/laundry_basket_12s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/metal_detector_02s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/coffeemaker_13s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/croissant_06s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/punch2_14s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/birthday_cake_01b_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/minivan_17s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/crib_14n_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/sleeping_bag_01b_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/pheasant_20s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/tube_top_11s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/crib_14n_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/bike_22s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/gondola_11s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/chaps_18s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/cordon_bleu_08s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/headscarf_03s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/laundry_basket_12s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/golf_cart_06s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/french_horn_03s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/vise_11s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/cart_09s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/bassoon_01b_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/television_12s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/skateboard_01b_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/popsicle_04s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/bassoon_01b_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/bug_08s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/tongs_12s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/orange_07s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/pickax_05s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/coconut_01b_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/rhinoceros_09s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/walnut_02s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/bread_19s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/wheat_05n_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/garlic_12n_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/dragonfly_01b_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/chest2_02s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/glove_11s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/batter_01b_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/bike_22s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/ferry_06s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/lamb_01b_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/eel_02s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/pretzel_01b_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/bullet_01s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/wheelchair_02s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/crab_17s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/pajamas_13s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/coffeemaker_13s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/fruit_01b_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/radish_10s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/marijuana_13s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/boat_01b_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/creme_brulee_01b_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/coverall_06s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/vise_11s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/seaweed_07s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/spoon_04s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/pie_18s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/panther_01b_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/bok_choy_03s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/cashew_01b_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/table_07s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/vise_11s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/bush_07s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/aircraft_carrier_06s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/chest2_02s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/gondola_11s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/dalmatian_12s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/chime_08s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/bonnet_08s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/flamingo_05s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/candlestick_04s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/sandpaper_08s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/panther_01b_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/ostrich_03s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/tiara_07s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/freezer_04s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/scooter_07s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/garlic_12n_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/birthday_cake_01b_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/bread_19s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/face_mask_12s_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/orange_07s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/raspberry_10n_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/sailboat_05s_nobackground_original.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/lamb_01b_fg.jpg'}, {'image_this_trial': 'stimuli/practice_stimuli/omelet_10s_fg.jpg'}]" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="stimuli/practice_conditions.xlsx" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="num"/>
+      <Param name="isTrials" updates="None" val="True" valType="bool"/>
+      <Param name="loopType" updates="None" val="random" valType="str"/>
+      <Param name="nReps" updates="None" val="1" valType="num"/>
+      <Param name="name" updates="None" val="trialsPracticeSequence" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="practice_trial"/>
+    <LoopTerminator name="trialsPracticeSequence"/>
+    <Routine name="afterPractice"/>
+    <LoopInitiator loopType="TrialHandler" name="resetSampleList">
+      <Param name="Selected rows" updates="None" val="" valType="str"/>
+      <Param name="conditions" updates="None" val="None" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="num"/>
+      <Param name="isTrials" updates="None" val="True" valType="bool"/>
+      <Param name="loopType" updates="None" val="random" valType="str"/>
+      <Param name="nReps" updates="None" val="20" valType="num"/>
+      <Param name="name" updates="None" val="resetSampleList" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="startBlock"/>
+    <LoopInitiator loopType="TrialHandler" name="block">
+      <Param name="Selected rows" updates="None" val="" valType="str"/>
+      <Param name="conditions" updates="None" val="None" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="num"/>
+      <Param name="isTrials" updates="None" val="True" valType="bool"/>
+      <Param name="loopType" updates="None" val="random" valType="str"/>
+      <Param name="nReps" updates="None" val="5" valType="num"/>
+      <Param name="name" updates="None" val="block" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <LoopInitiator loopType="TrialHandler" name="countdown">
+      <Param name="Selected rows" updates="None" val="" valType="str"/>
+      <Param name="conditions" updates="None" val="[{'countdownSeconds': 15}, {'countdownSeconds': 14}, {'countdownSeconds': 13}, {'countdownSeconds': 12}, {'countdownSeconds': 11}, {'countdownSeconds': 10}, {'countdownSeconds': 9}, {'countdownSeconds': 8}, {'countdownSeconds': 7}, {'countdownSeconds': 6}, {'countdownSeconds': 5}, {'countdownSeconds': 4}, {'countdownSeconds': 3}, {'countdownSeconds': 2}, {'countdownSeconds': 1}]" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="stimuli/countdown.xlsx" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="num"/>
+      <Param name="isTrials" updates="None" val="True" valType="bool"/>
+      <Param name="loopType" updates="None" val="sequential" valType="str"/>
+      <Param name="nReps" updates="None" val="1" valType="num"/>
+      <Param name="name" updates="None" val="countdown" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="startSequence"/>
+    <LoopTerminator name="countdown"/>
+    <Routine name="selectingImagesThisSequence"/>
+    <LoopInitiator loopType="TrialHandler" name="trials">
+      <Param name="Selected rows" updates="None" val="$selectedRows" valType="str"/>
+      <Param name="conditions" updates="None" val="[{'image_this_trial': 'stimuli/gel_14s_fg.jpg'}, {'image_this_trial': 'stimuli/sundae_13s_fg.jpg'}, {'image_this_trial': 'stimuli/pumpkin_21n_texture.jpg'}, {'image_this_trial': 'stimuli/boa_13s_fg.jpg'}, {'image_this_trial': 'stimuli/sewing_kit_14s_texture.jpg'}, {'image_this_trial': 'stimuli/graffiti_17s_texture.jpg'}, {'image_this_trial': 'stimuli/joystick_14s_fg.jpg'}, {'image_this_trial': 'stimuli/lawnmower_14s_fg.jpg'}, {'image_this_trial': 'stimuli/dish_14s_texture.jpg'}, {'image_this_trial': 'stimuli/polaroid_13s.jpg'}, {'image_this_trial': 'stimuli/penguin_14s.jpg'}, {'image_this_trial': 'stimuli/cupcake_17s_fg.jpg'}, {'image_this_trial': 'stimuli/crank_16s.jpg'}, {'image_this_trial': 'stimuli/crayon_15s_fg.jpg'}, {'image_this_trial': 'stimuli/cow_16n_fg.jpg'}, {'image_this_trial': 'stimuli/monkey_18n_texture.jpg'}, {'image_this_trial': 'stimuli/drawer_13s_fg.jpg'}, {'image_this_trial': 'stimuli/nest_13s.jpg'}, {'image_this_trial': 'stimuli/ball_16s_fg.jpg'}, {'image_this_trial': 'stimuli/cheetah_13n_texture.jpg'}, {'image_this_trial': 'stimuli/butterfly_16n.jpg'}, {'image_this_trial': 'stimuli/ferris_wheel_20s.jpg'}, {'image_this_trial': 'stimuli/eggbeater_15s.jpg'}, {'image_this_trial': 'stimuli/limousine_15s.jpg'}, {'image_this_trial': 'stimuli/graffiti_17s.jpg'}, {'image_this_trial': 'stimuli/headphones_13s_fg.jpg'}, {'image_this_trial': 'stimuli/kazoo_14s_fg.jpg'}, {'image_this_trial': 'stimuli/grape_20s_texture.jpg'}, {'image_this_trial': 'stimuli/platypus_13s_fg.jpg'}, {'image_this_trial': 'stimuli/urinal_13s.jpg'}, {'image_this_trial': 'stimuli/seesaw_13s_fg.jpg'}, {'image_this_trial': 'stimuli/dolly_13s_fg.jpg'}, {'image_this_trial': 'stimuli/screwdriver_13s.jpg'}, {'image_this_trial': 'stimuli/tuxedo_16s_texture.jpg'}, {'image_this_trial': 'stimuli/bobsled_14s_fg.jpg'}, {'image_this_trial': 'stimuli/bullet_13n.jpg'}, {'image_this_trial': 'stimuli/rabbit_13n_fg.jpg'}, {'image_this_trial': 'stimuli/spoon_13n_fg.jpg'}, {'image_this_trial': 'stimuli/earring_16n_texture.jpg'}, {'image_this_trial': 'stimuli/tiramisu_14s_fg.jpg'}, {'image_this_trial': 'stimuli/uniform_14s_fg.jpg'}, {'image_this_trial': 'stimuli/donut_15s_fg.jpg'}, {'image_this_trial': 'stimuli/floss_13s.jpg'}, {'image_this_trial': 'stimuli/hula_hoop_16s.jpg'}, {'image_this_trial': 'stimuli/bear_20n_texture.jpg'}, {'image_this_trial': 'stimuli/cheetah_13n_fg.jpg'}, {'image_this_trial': 'stimuli/bike_14s.jpg'}, {'image_this_trial': 'stimuli/helicopter_25s_fg.jpg'}, {'image_this_trial': 'stimuli/road_sign_16s_texture.jpg'}, {'image_this_trial': 'stimuli/pot_16s_texture.jpg'}, {'image_this_trial': 'stimuli/canoe_20s_texture.jpg'}, {'image_this_trial': 'stimuli/ladder_15s_texture.jpg'}, {'image_this_trial': 'stimuli/balloon_19s_texture.jpg'}, {'image_this_trial': 'stimuli/rabbit_13n.jpg'}, {'image_this_trial': 'stimuli/canoe_20s.jpg'}, {'image_this_trial': 'stimuli/defibrillator_14s_texture.jpg'}, {'image_this_trial': 'stimuli/boa_13s_texture.jpg'}, {'image_this_trial': 'stimuli/drawer_13s_texture.jpg'}, {'image_this_trial': 'stimuli/pot_16s.jpg'}, {'image_this_trial': 'stimuli/boxer_shorts_13s.jpg'}, {'image_this_trial': 'stimuli/sundae_13s_texture.jpg'}, {'image_this_trial': 'stimuli/crank_16s_texture.jpg'}, {'image_this_trial': 'stimuli/trowel_17s_texture.jpg'}, {'image_this_trial': 'stimuli/suspenders_14s.jpg'}, {'image_this_trial': 'stimuli/cufflink_16s_fg.jpg'}, {'image_this_trial': 'stimuli/brownie_14s_texture.jpg'}, {'image_this_trial': 'stimuli/baby_17s_fg.jpg'}, {'image_this_trial': 'stimuli/pie_15s_fg.jpg'}, {'image_this_trial': 'stimuli/oatmeal_16s.jpg'}, {'image_this_trial': 'stimuli/beer_14s_texture.jpg'}, {'image_this_trial': 'stimuli/bagel_17s_fg.jpg'}, {'image_this_trial': 'stimuli/football_helmet_15s_texture.jpg'}, {'image_this_trial': 'stimuli/blind_19s.jpg'}, {'image_this_trial': 'stimuli/altar_13s_fg.jpg'}, {'image_this_trial': 'stimuli/cupcake_17s.jpg'}, {'image_this_trial': 'stimuli/bee_25s.jpg'}, {'image_this_trial': 'stimuli/mousetrap_14s_texture.jpg'}, {'image_this_trial': 'stimuli/wig_13s.jpg'}, {'image_this_trial': 'stimuli/joystick_14s.jpg'}, {'image_this_trial': 'stimuli/hippopotamus_16s_texture.jpg'}, {'image_this_trial': 'stimuli/hippopotamus_16s.jpg'}, {'image_this_trial': 'stimuli/grape_20s.jpg'}, {'image_this_trial': 'stimuli/crib_16n_texture.jpg'}, {'image_this_trial': 'stimuli/alligator_14n.jpg'}, {'image_this_trial': 'stimuli/vase_19n.jpg'}, {'image_this_trial': 'stimuli/dragonfly_13s_fg.jpg'}, {'image_this_trial': 'stimuli/whip_14s.jpg'}, {'image_this_trial': 'stimuli/crayon_15s_texture.jpg'}, {'image_this_trial': 'stimuli/telescope_13n_texture.jpg'}, {'image_this_trial': 'stimuli/flower_17s_texture.jpg'}, {'image_this_trial': 'stimuli/boat_14n_texture.jpg'}, {'image_this_trial': 'stimuli/wallpaper_13s_fg.jpg'}, {'image_this_trial': 'stimuli/shell2_16s_fg.jpg'}, {'image_this_trial': 'stimuli/cheese_14n_texture.jpg'}, {'image_this_trial': 'stimuli/waffle_iron_13s_fg.jpg'}, {'image_this_trial': 'stimuli/clipboard_14s_texture.jpg'}, {'image_this_trial': 'stimuli/joystick_14s_texture.jpg'}, {'image_this_trial': 'stimuli/meatball_15s.jpg'}, {'image_this_trial': 'stimuli/football_helmet_15s_fg.jpg'}, {'image_this_trial': 'stimuli/quill_15s_texture.jpg'}, {'image_this_trial': 'stimuli/easel_15s_fg.jpg'}, {'image_this_trial': 'stimuli/horse_17s.jpg'}, {'image_this_trial': 'stimuli/sword_13s.jpg'}, {'image_this_trial': 'stimuli/bag_13s_texture.jpg'}, {'image_this_trial': 'stimuli/strainer_14s.jpg'}, {'image_this_trial': 'stimuli/television_14n_fg.jpg'}, {'image_this_trial': 'stimuli/jar_14s.jpg'}, {'image_this_trial': 'stimuli/donut_15s_texture.jpg'}, {'image_this_trial': 'stimuli/vase_19n_fg.jpg'}, {'image_this_trial': 'stimuli/peach_14n_texture.jpg'}, {'image_this_trial': 'stimuli/pothole_13s_texture.jpg'}, {'image_this_trial': 'stimuli/closet_13s.jpg'}, {'image_this_trial': 'stimuli/strainer_14s_texture.jpg'}, {'image_this_trial': 'stimuli/mailbox_16s_texture.jpg'}, {'image_this_trial': 'stimuli/ribbon_13s_fg.jpg'}, {'image_this_trial': 'stimuli/shoe_14s_fg.jpg'}, {'image_this_trial': 'stimuli/beaver_13n_texture.jpg'}, {'image_this_trial': 'stimuli/panda_14s.jpg'}, {'image_this_trial': 'stimuli/bear_20n.jpg'}, {'image_this_trial': 'stimuli/t-shirt_13s_texture.jpg'}, {'image_this_trial': 'stimuli/omelet_16s_texture.jpg'}, {'image_this_trial': 'stimuli/shoe_14s_texture.jpg'}, {'image_this_trial': 'stimuli/drain_16s_texture.jpg'}, {'image_this_trial': 'stimuli/butterfly_16n_fg.jpg'}, {'image_this_trial': 'stimuli/caterpillar_20s_texture.jpg'}, {'image_this_trial': 'stimuli/guacamole_18s_texture.jpg'}, {'image_this_trial': 'stimuli/nest_13s_texture.jpg'}, {'image_this_trial': 'stimuli/boat_14n.jpg'}, {'image_this_trial': 'stimuli/sundial_13s_fg.jpg'}, {'image_this_trial': 'stimuli/lion_25s_fg.jpg'}, {'image_this_trial': 'stimuli/monkey_18n.jpg'}, {'image_this_trial': 'stimuli/mailbox_16s.jpg'}, {'image_this_trial': 'stimuli/tattoo_18s_fg.jpg'}, {'image_this_trial': 'stimuli/grate_13s_fg.jpg'}, {'image_this_trial': 'stimuli/key_17s.jpg'}, {'image_this_trial': 'stimuli/lion_25s.jpg'}, {'image_this_trial': 'stimuli/bagel_17s.jpg'}, {'image_this_trial': 'stimuli/battery_13s_texture.jpg'}, {'image_this_trial': 'stimuli/bag_13s_fg.jpg'}, {'image_this_trial': 'stimuli/whip_14s_texture.jpg'}, {'image_this_trial': 'stimuli/manhole_17n.jpg'}, {'image_this_trial': 'stimuli/brace_14s_texture.jpg'}, {'image_this_trial': 'stimuli/tiramisu_14s_texture.jpg'}, {'image_this_trial': 'stimuli/balloon_19s_fg.jpg'}, {'image_this_trial': 'stimuli/cymbal_15s_texture.jpg'}, {'image_this_trial': 'stimuli/jam_15s_texture.jpg'}, {'image_this_trial': 'stimuli/balloon_19s.jpg'}, {'image_this_trial': 'stimuli/dolly_13s_texture.jpg'}, {'image_this_trial': 'stimuli/brownie_14s_fg.jpg'}, {'image_this_trial': 'stimuli/wallpaper_13s_texture.jpg'}, {'image_this_trial': 'stimuli/broccoli_14s_texture.jpg'}, {'image_this_trial': 'stimuli/telescope_13n.jpg'}, {'image_this_trial': 'stimuli/lawnmower_14s_texture.jpg'}, {'image_this_trial': 'stimuli/caterpillar_20s_fg.jpg'}, {'image_this_trial': 'stimuli/nose_13s_texture.jpg'}, {'image_this_trial': 'stimuli/headphones_13s_texture.jpg'}, {'image_this_trial': 'stimuli/hay_13s_texture.jpg'}, {'image_this_trial': 'stimuli/beaver_13n_fg.jpg'}, {'image_this_trial': 'stimuli/sink_13n_fg.jpg'}, {'image_this_trial': 'stimuli/pacifier_14s.jpg'}, {'image_this_trial': 'stimuli/pothole_13s.jpg'}, {'image_this_trial': 'stimuli/bench_16n_texture.jpg'}, {'image_this_trial': 'stimuli/banana_13s_fg.jpg'}, {'image_this_trial': 'stimuli/dresser_18n_texture.jpg'}, {'image_this_trial': 'stimuli/piano_13n_fg.jpg'}, {'image_this_trial': 'stimuli/computer_screen_16s.jpg'}, {'image_this_trial': 'stimuli/dresser_18n.jpg'}, {'image_this_trial': 'stimuli/pie_15s.jpg'}, {'image_this_trial': 'stimuli/seesaw_13s.jpg'}, {'image_this_trial': 'stimuli/chipmunk_16n.jpg'}, {'image_this_trial': 'stimuli/dragonfly_13s.jpg'}, {'image_this_trial': 'stimuli/brownie_14s.jpg'}, {'image_this_trial': 'stimuli/thermostat_16s_fg.jpg'}, {'image_this_trial': 'stimuli/padlock_14n_texture.jpg'}, {'image_this_trial': 'stimuli/flower_17s.jpg'}, {'image_this_trial': 'stimuli/trowel_17s_fg.jpg'}, {'image_this_trial': 'stimuli/sundial_13s.jpg'}, {'image_this_trial': 'stimuli/bed_20n_fg.jpg'}, {'image_this_trial': 'stimuli/grate_13s.jpg'}, {'image_this_trial': 'stimuli/dish_14s.jpg'}, {'image_this_trial': 'stimuli/watch_13s.jpg'}, {'image_this_trial': 'stimuli/hedgehog_15n_texture.jpg'}, {'image_this_trial': 'stimuli/dough_19s.jpg'}, {'image_this_trial': 'stimuli/helicopter_25s_texture.jpg'}, {'image_this_trial': 'stimuli/easel_15s.jpg'}, {'image_this_trial': 'stimuli/bean_13s.jpg'}, {'image_this_trial': 'stimuli/tomato_13n.jpg'}, {'image_this_trial': 'stimuli/starfish_15n_texture.jpg'}, {'image_this_trial': 'stimuli/extinguisher_15s_fg.jpg'}, {'image_this_trial': 'stimuli/fudge_14s.jpg'}, {'image_this_trial': 'stimuli/altar_13s.jpg'}, {'image_this_trial': 'stimuli/guacamole_18s_fg.jpg'}, {'image_this_trial': 'stimuli/treadmill_16n.jpg'}, {'image_this_trial': 'stimuli/helicopter_25s.jpg'}, {'image_this_trial': 'stimuli/microscope_14n_texture.jpg'}, {'image_this_trial': 'stimuli/spoon_13n.jpg'}, {'image_this_trial': 'stimuli/hairbrush_13s_texture.jpg'}, {'image_this_trial': 'stimuli/stopwatch_13s_texture.jpg'}, {'image_this_trial': 'stimuli/hay_13s_fg.jpg'}, {'image_this_trial': 'stimuli/pan_14s_fg.jpg'}, {'image_this_trial': 'stimuli/umbrella_13s.jpg'}, {'image_this_trial': 'stimuli/nest_13s_fg.jpg'}, {'image_this_trial': 'stimuli/wasp_15n_texture.jpg'}, {'image_this_trial': 'stimuli/chest1_14s.jpg'}, {'image_this_trial': 'stimuli/ribbon_13s_texture.jpg'}, {'image_this_trial': 'stimuli/wig_13s_texture.jpg'}, {'image_this_trial': 'stimuli/grape_20s_fg.jpg'}, {'image_this_trial': 'stimuli/bullet_13n_texture.jpg'}, {'image_this_trial': 'stimuli/shredder_13s_texture.jpg'}, {'image_this_trial': 'stimuli/piano_13n_texture.jpg'}, {'image_this_trial': 'stimuli/mosquito_net_13s_fg.jpg'}, {'image_this_trial': 'stimuli/canoe_20s_fg.jpg'}, {'image_this_trial': 'stimuli/pot_16s_fg.jpg'}, {'image_this_trial': 'stimuli/crib_16n.jpg'}, {'image_this_trial': 'stimuli/toothpick_15n_fg.jpg'}, {'image_this_trial': 'stimuli/jam_15s.jpg'}, {'image_this_trial': 'stimuli/mango_13s_fg.jpg'}, {'image_this_trial': 'stimuli/cardigan_13s_texture.jpg'}, {'image_this_trial': 'stimuli/banana_13s.jpg'}, {'image_this_trial': 'stimuli/bell_14n_fg.jpg'}, {'image_this_trial': 'stimuli/cookie_15s_fg.jpg'}, {'image_this_trial': 'stimuli/ball_16s.jpg'}, {'image_this_trial': 'stimuli/crank_16s_fg.jpg'}, {'image_this_trial': 'stimuli/aluminum_foil_15s_fg.jpg'}, {'image_this_trial': 'stimuli/velcro_13s.jpg'}, {'image_this_trial': 'stimuli/bed_20n.jpg'}, {'image_this_trial': 'stimuli/bench_16n.jpg'}, {'image_this_trial': 'stimuli/limousine_15s_texture.jpg'}, {'image_this_trial': 'stimuli/bike_14s_texture.jpg'}, {'image_this_trial': 'stimuli/umbrella_13s_texture.jpg'}, {'image_this_trial': 'stimuli/camel_13n_texture.jpg'}, {'image_this_trial': 'stimuli/thermostat_16s_texture.jpg'}, {'image_this_trial': 'stimuli/waffle_iron_13s.jpg'}, {'image_this_trial': 'stimuli/lasagna_13s.jpg'}, {'image_this_trial': 'stimuli/suspenders_14s_texture.jpg'}, {'image_this_trial': 'stimuli/broccoli_14s.jpg'}, {'image_this_trial': 'stimuli/couch_22s.jpg'}, {'image_this_trial': 'stimuli/hedgehog_15n.jpg'}, {'image_this_trial': 'stimuli/brace_14s_fg.jpg'}, {'image_this_trial': 'stimuli/shell2_16s_texture.jpg'}, {'image_this_trial': 'stimuli/tent_14n_fg.jpg'}, {'image_this_trial': 'stimuli/lemonade_14s_texture.jpg'}, {'image_this_trial': 'stimuli/typewriter_13s_texture.jpg'}, {'image_this_trial': 'stimuli/thumbtack_13s_fg.jpg'}, {'image_this_trial': 'stimuli/jam_15s_fg.jpg'}, {'image_this_trial': 'stimuli/coat_rack_13s_texture.jpg'}, {'image_this_trial': 'stimuli/meatball_15s_fg.jpg'}, {'image_this_trial': 'stimuli/altar_13s_texture.jpg'}, {'image_this_trial': 'stimuli/headlamp_14s_fg.jpg'}, {'image_this_trial': 'stimuli/dress_13s_fg.jpg'}, {'image_this_trial': 'stimuli/cotton_candy_13s.jpg'}, {'image_this_trial': 'stimuli/thumbtack_13s_texture.jpg'}, {'image_this_trial': 'stimuli/horseshoe_13n_texture.jpg'}, {'image_this_trial': 'stimuli/omelet_16s.jpg'}, {'image_this_trial': 'stimuli/kazoo_14s.jpg'}, {'image_this_trial': 'stimuli/nose_13s_fg.jpg'}, {'image_this_trial': 'stimuli/ashtray_14n_fg.jpg'}, {'image_this_trial': 'stimuli/rabbit_13n_texture.jpg'}, {'image_this_trial': 'stimuli/treadmill_16n_texture.jpg'}, {'image_this_trial': 'stimuli/boat_14n_fg.jpg'}, {'image_this_trial': 'stimuli/beaver_13n.jpg'}, {'image_this_trial': 'stimuli/bean_13s_texture.jpg'}, {'image_this_trial': 'stimuli/drain_16s.jpg'}, {'image_this_trial': 'stimuli/camel_13n_fg.jpg'}, {'image_this_trial': 'stimuli/pear_13s_texture.jpg'}, {'image_this_trial': 'stimuli/lawnmower_14s.jpg'}, {'image_this_trial': 'stimuli/turtle_16n.jpg'}, {'image_this_trial': 'stimuli/football_helmet_15s.jpg'}, {'image_this_trial': 'stimuli/hovercraft_13n_texture.jpg'}, {'image_this_trial': 'stimuli/fudge_14s_fg.jpg'}, {'image_this_trial': 'stimuli/fish_13s.jpg'}, {'image_this_trial': 'stimuli/iguana_20s_fg.jpg'}, {'image_this_trial': 'stimuli/pumpkin_21n.jpg'}, {'image_this_trial': 'stimuli/shell2_16s.jpg'}, {'image_this_trial': 'stimuli/blowtorch_13n_fg.jpg'}, {'image_this_trial': 'stimuli/tent_14n_texture.jpg'}, {'image_this_trial': 'stimuli/cucumber_13s_texture.jpg'}, {'image_this_trial': 'stimuli/chipmunk_16n_texture.jpg'}, {'image_this_trial': 'stimuli/cheese_14n_fg.jpg'}, {'image_this_trial': 'stimuli/mosquito_15n_texture.jpg'}, {'image_this_trial': 'stimuli/t-shirt_13s.jpg'}, {'image_this_trial': 'stimuli/mosquito_net_13s_texture.jpg'}, {'image_this_trial': 'stimuli/bobsled_14s.jpg'}, {'image_this_trial': 'stimuli/hovercraft_13n_fg.jpg'}, {'image_this_trial': 'stimuli/drawer_13s.jpg'}, {'image_this_trial': 'stimuli/sword_13s_fg.jpg'}, {'image_this_trial': 'stimuli/cufflink_16s_texture.jpg'}, {'image_this_trial': 'stimuli/limousine_15s_fg.jpg'}, {'image_this_trial': 'stimuli/pumpkin_21n_fg.jpg'}, {'image_this_trial': 'stimuli/panda_14s_texture.jpg'}, {'image_this_trial': 'stimuli/typewriter_13s.jpg'}, {'image_this_trial': 'stimuli/candelabra_14s.jpg'}, {'image_this_trial': 'stimuli/turtle_16n_fg.jpg'}, {'image_this_trial': 'stimuli/penguin_14s_texture.jpg'}, {'image_this_trial': 'stimuli/platypus_13s.jpg'}, {'image_this_trial': 'stimuli/road_sign_16s_fg.jpg'}, {'image_this_trial': 'stimuli/coat_rack_13s.jpg'}, {'image_this_trial': 'stimuli/tiramisu_14s.jpg'}, {'image_this_trial': 'stimuli/manhole_17n_texture.jpg'}, {'image_this_trial': 'stimuli/tamale_16s_fg.jpg'}, {'image_this_trial': 'stimuli/taco_13n_texture.jpg'}, {'image_this_trial': 'stimuli/watch_13s_fg.jpg'}, {'image_this_trial': 'stimuli/alligator_14n_fg.jpg'}, {'image_this_trial': 'stimuli/cashew_15n_fg.jpg'}, {'image_this_trial': 'stimuli/ladder_15s.jpg'}, {'image_this_trial': 'stimuli/baby_17s_texture.jpg'}, {'image_this_trial': 'stimuli/avocado_16s_fg.jpg'}, {'image_this_trial': 'stimuli/pan_14s_texture.jpg'}, {'image_this_trial': 'stimuli/pacifier_14s_fg.jpg'}, {'image_this_trial': 'stimuli/sewing_kit_14s.jpg'}, {'image_this_trial': 'stimuli/earring_16n_fg.jpg'}, {'image_this_trial': 'stimuli/candelabra_14s_texture.jpg'}, {'image_this_trial': 'stimuli/bike_14s_fg.jpg'}, {'image_this_trial': 'stimuli/iron_14s_texture.jpg'}, {'image_this_trial': 'stimuli/panda_14s_fg.jpg'}, {'image_this_trial': 'stimuli/iron_14s_fg.jpg'}, {'image_this_trial': 'stimuli/penguin_14s_fg.jpg'}, {'image_this_trial': 'stimuli/butterfly_16n_texture.jpg'}, {'image_this_trial': 'stimuli/bed_20n_texture.jpg'}, {'image_this_trial': 'stimuli/closet_13s_texture.jpg'}, {'image_this_trial': 'stimuli/caterpillar_20s.jpg'}, {'image_this_trial': 'stimuli/cotton_candy_13s_texture.jpg'}, {'image_this_trial': 'stimuli/monkey_18n_fg.jpg'}, {'image_this_trial': 'stimuli/drain_16s_fg.jpg'}, {'image_this_trial': 'stimuli/floss_13s_texture.jpg'}, {'image_this_trial': 'stimuli/chest1_14s_texture.jpg'}, {'image_this_trial': 'stimuli/easel_15s_texture.jpg'}, {'image_this_trial': 'stimuli/urinal_13s_fg.jpg'}, {'image_this_trial': 'stimuli/pear_13s_fg.jpg'}, {'image_this_trial': 'stimuli/computer_screen_16s_fg.jpg'}, {'image_this_trial': 'stimuli/dolly_13s.jpg'}, {'image_this_trial': 'stimuli/gel_14s_texture.jpg'}, {'image_this_trial': 'stimuli/brace_14s.jpg'}, {'image_this_trial': 'stimuli/dough_19s_texture.jpg'}, {'image_this_trial': 'stimuli/knife_15s_texture.jpg'}, {'image_this_trial': 'stimuli/peach_14n_fg.jpg'}, {'image_this_trial': 'stimuli/wasp_15n.jpg'}, {'image_this_trial': 'stimuli/toothpick_15n_texture.jpg'}, {'image_this_trial': 'stimuli/bassinet_13s_texture.jpg'}, {'image_this_trial': 'stimuli/urinal_13s_texture.jpg'}, {'image_this_trial': 'stimuli/crib_16n_fg.jpg'}, {'image_this_trial': 'stimuli/blind_19s_fg.jpg'}, {'image_this_trial': 'stimuli/taco_13n_fg.jpg'}, {'image_this_trial': 'stimuli/defibrillator_14s_fg.jpg'}, {'image_this_trial': 'stimuli/velcro_13s_texture.jpg'}, {'image_this_trial': 'stimuli/horseshoe_13n_fg.jpg'}, {'image_this_trial': 'stimuli/taco_13n.jpg'}, {'image_this_trial': 'stimuli/footprint_15s.jpg'}, {'image_this_trial': 'stimuli/lasagna_13s_fg.jpg'}, {'image_this_trial': 'stimuli/okra_13n_fg.jpg'}, {'image_this_trial': 'stimuli/aluminum_foil_15s_texture.jpg'}, {'image_this_trial': 'stimuli/tattoo_18s.jpg'}, {'image_this_trial': 'stimuli/guardrail_16n_texture.jpg'}, {'image_this_trial': 'stimuli/bassinet_13s_fg.jpg'}, {'image_this_trial': 'stimuli/sewing_kit_14s_fg.jpg'}, {'image_this_trial': 'stimuli/stopwatch_13s.jpg'}, {'image_this_trial': 'stimuli/tuxedo_16s.jpg'}, {'image_this_trial': 'stimuli/gel_14s.jpg'}, {'image_this_trial': 'stimuli/thermostat_16s.jpg'}, {'image_this_trial': 'stimuli/shredder_13s_fg.jpg'}, {'image_this_trial': 'stimuli/tuxedo_16s_fg.jpg'}, {'image_this_trial': 'stimuli/candelabra_14s_fg.jpg'}, {'image_this_trial': 'stimuli/uniform_14s_texture.jpg'}, {'image_this_trial': 'stimuli/axe_14n_fg.jpg'}, {'image_this_trial': 'stimuli/cymbal_15s_fg.jpg'}, {'image_this_trial': 'stimuli/mailbox_16s_fg.jpg'}, {'image_this_trial': 'stimuli/polaroid_13s_texture.jpg'}, {'image_this_trial': 'stimuli/knife_15s_fg.jpg'}, {'image_this_trial': 'stimuli/horseshoe_13n.jpg'}, {'image_this_trial': 'stimuli/peach_14n.jpg'}, {'image_this_trial': 'stimuli/computer_screen_16s_texture.jpg'}, {'image_this_trial': 'stimuli/kimono_14s.jpg'}, {'image_this_trial': 'stimuli/ashtray_14n.jpg'}, {'image_this_trial': 'stimuli/dresser_18n_fg.jpg'}, {'image_this_trial': 'stimuli/screwdriver_13s_fg.jpg'}, {'image_this_trial': 'stimuli/strainer_14s_fg.jpg'}, {'image_this_trial': 'stimuli/seesaw_13s_texture.jpg'}, {'image_this_trial': 'stimuli/typewriter_13s_fg.jpg'}, {'image_this_trial': 'stimuli/stalagmite_14s_texture.jpg'}, {'image_this_trial': 'stimuli/streetlight_13s_fg.jpg'}, {'image_this_trial': 'stimuli/cookie_15s_texture.jpg'}, {'image_this_trial': 'stimuli/umbrella_13s_fg.jpg'}, {'image_this_trial': 'stimuli/t-shirt_13s_fg.jpg'}, {'image_this_trial': 'stimuli/pacifier_14s_texture.jpg'}, {'image_this_trial': 'stimuli/tent_14n.jpg'}, {'image_this_trial': 'stimuli/sink_13n.jpg'}, {'image_this_trial': 'stimuli/mango_13s_texture.jpg'}, {'image_this_trial': 'stimuli/fudge_14s_texture.jpg'}, {'image_this_trial': 'stimuli/ferris_wheel_20s_texture.jpg'}, {'image_this_trial': 'stimuli/taillight_13s_texture.jpg'}, {'image_this_trial': 'stimuli/hedgehog_15n_fg.jpg'}, {'image_this_trial': 'stimuli/bulldozer_22n.jpg'}, {'image_this_trial': 'stimuli/baby_17s.jpg'}, {'image_this_trial': 'stimuli/padlock_14n_fg.jpg'}, {'image_this_trial': 'stimuli/okra_13n.jpg'}, {'image_this_trial': 'stimuli/dress_13s.jpg'}, {'image_this_trial': 'stimuli/sim_card_13s_texture.jpg'}, {'image_this_trial': 'stimuli/wallpaper_13s.jpg'}, {'image_this_trial': 'stimuli/guardrail_16n_fg.jpg'}, {'image_this_trial': 'stimuli/marshmallow_13s.jpg'}, {'image_this_trial': 'stimuli/meat_13s.jpg'}, {'image_this_trial': 'stimuli/stiletto_15s.jpg'}, {'image_this_trial': 'stimuli/marshmallow_13s_fg.jpg'}, {'image_this_trial': 'stimuli/piano_13n.jpg'}, {'image_this_trial': 'stimuli/broccoli_14s_fg.jpg'}, {'image_this_trial': 'stimuli/oatmeal_16s_fg.jpg'}, {'image_this_trial': 'stimuli/key_17s_texture.jpg'}, {'image_this_trial': 'stimuli/couch_22s_fg.jpg'}, {'image_this_trial': 'stimuli/mango_13s.jpg'}, {'image_this_trial': 'stimuli/pan_14s.jpg'}, {'image_this_trial': 'stimuli/dress_13s_texture.jpg'}, {'image_this_trial': 'stimuli/cupcake_17s_texture.jpg'}, {'image_this_trial': 'stimuli/iron_14s.jpg'}, {'image_this_trial': 'stimuli/footprint_15s_fg.jpg'}, {'image_this_trial': 'stimuli/mosquito_15n.jpg'}, {'image_this_trial': 'stimuli/manhole_17n_fg.jpg'}, {'image_this_trial': 'stimuli/meat_13s_texture.jpg'}, {'image_this_trial': 'stimuli/stopwatch_13s_fg.jpg'}, {'image_this_trial': 'stimuli/lemonade_14s_fg.jpg'}, {'image_this_trial': 'stimuli/extinguisher_15s.jpg'}, {'image_this_trial': 'stimuli/whip_14s_fg.jpg'}, {'image_this_trial': 'stimuli/streetlight_13s.jpg'}, {'image_this_trial': 'stimuli/road_sign_16s.jpg'}, {'image_this_trial': 'stimuli/headlamp_14s_texture.jpg'}, {'image_this_trial': 'stimuli/cardigan_13s.jpg'}, {'image_this_trial': 'stimuli/bear_20n_fg.jpg'}, {'image_this_trial': 'stimuli/television_14n.jpg'}, {'image_this_trial': 'stimuli/ribbon_13s.jpg'}, {'image_this_trial': 'stimuli/camel_13n.jpg'}, {'image_this_trial': 'stimuli/cufflink_16s.jpg'}, {'image_this_trial': 'stimuli/bench_16n_fg.jpg'}, {'image_this_trial': 'stimuli/bag_13s.jpg'}, {'image_this_trial': 'stimuli/earring_16n.jpg'}, {'image_this_trial': 'stimuli/screwdriver_13s_texture.jpg'}, {'image_this_trial': 'stimuli/boxer_shorts_13s_fg.jpg'}, {'image_this_trial': 'stimuli/aluminum_foil_15s.jpg'}, {'image_this_trial': 'stimuli/tomato_13n_texture.jpg'}, {'image_this_trial': 'stimuli/blowtorch_13n_texture.jpg'}, {'image_this_trial': 'stimuli/extinguisher_15s_texture.jpg'}, {'image_this_trial': 'stimuli/chest1_14s_fg.jpg'}, {'image_this_trial': 'stimuli/hay_13s.jpg'}, {'image_this_trial': 'stimuli/hula_hoop_16s_texture.jpg'}, {'image_this_trial': 'stimuli/dragonfly_13s_texture.jpg'}, {'image_this_trial': 'stimuli/banana_13s_texture.jpg'}, {'image_this_trial': 'stimuli/starfish_15n.jpg'}, {'image_this_trial': 'stimuli/aircraft_carrier_22s_fg.jpg'}, {'image_this_trial': 'stimuli/polaroid_13s_fg.jpg'}, {'image_this_trial': 'stimuli/boxer_shorts_13s_texture.jpg'}, {'image_this_trial': 'stimuli/nose_13s.jpg'}, {'image_this_trial': 'stimuli/milkshake_17s_texture.jpg'}, {'image_this_trial': 'stimuli/cucumber_13s.jpg'}, {'image_this_trial': 'stimuli/marshmallow_13s_texture.jpg'}, {'image_this_trial': 'stimuli/battery_13s_fg.jpg'}, {'image_this_trial': 'stimuli/pothole_13s_fg.jpg'}, {'image_this_trial': 'stimuli/mousetrap_14s_fg.jpg'}, {'image_this_trial': 'stimuli/cookie_15s.jpg'}, {'image_this_trial': 'stimuli/beer_14s_fg.jpg'}, {'image_this_trial': 'stimuli/avocado_16s.jpg'}, {'image_this_trial': 'stimuli/cow_16n_texture.jpg'}, {'image_this_trial': 'stimuli/cow_16n.jpg'}, {'image_this_trial': 'stimuli/beachball_16s_fg.jpg'}, {'image_this_trial': 'stimuli/microscope_14n_fg.jpg'}, {'image_this_trial': 'stimuli/dish_14s_fg.jpg'}, {'image_this_trial': 'stimuli/tamale_16s.jpg'}, {'image_this_trial': 'stimuli/graffiti_17s_fg.jpg'}, {'image_this_trial': 'stimuli/omelet_16s_fg.jpg'}, {'image_this_trial': 'stimuli/sundae_13s.jpg'}, {'image_this_trial': 'stimuli/velcro_13s_fg.jpg'}, {'image_this_trial': 'stimuli/ladder_15s_fg.jpg'}, {'image_this_trial': 'stimuli/mousetrap_14s.jpg'}, {'image_this_trial': 'stimuli/knife_15s.jpg'}, {'image_this_trial': 'stimuli/aircraft_carrier_22s.jpg'}, {'image_this_trial': 'stimuli/bagel_17s_texture.jpg'}, {'image_this_trial': 'stimuli/chipmunk_16n_fg.jpg'}, {'image_this_trial': 'stimuli/kazoo_14s_texture.jpg'}, {'image_this_trial': 'stimuli/sim_card_13s.jpg'}, {'image_this_trial': 'stimuli/coat_rack_13s_fg.jpg'}, {'image_this_trial': 'stimuli/defibrillator_14s.jpg'}, {'image_this_trial': 'stimuli/bee_25s_texture.jpg'}, {'image_this_trial': 'stimuli/starfish_15n_fg.jpg'}, {'image_this_trial': 'stimuli/headphones_13s.jpg'}, {'image_this_trial': 'stimuli/quill_15s.jpg'}, {'image_this_trial': 'stimuli/key_17s_fg.jpg'}, {'image_this_trial': 'stimuli/battery_13s.jpg'}, {'image_this_trial': 'stimuli/padlock_14n.jpg'}, {'image_this_trial': 'stimuli/ferris_wheel_20s_fg.jpg'}, {'image_this_trial': 'stimuli/cardigan_13s_fg.jpg'}, {'image_this_trial': 'stimuli/ball_16s_texture.jpg'}, {'image_this_trial': 'stimuli/sword_13s_texture.jpg'}, {'image_this_trial': 'stimuli/sundial_13s_texture.jpg'}, {'image_this_trial': 'stimuli/aircraft_carrier_22s_texture.jpg'}, {'image_this_trial': 'stimuli/stalagmite_14s.jpg'}, {'image_this_trial': 'stimuli/grate_13s_texture.jpg'}, {'image_this_trial': 'stimuli/quill_15s_fg.jpg'}, {'image_this_trial': 'stimuli/uniform_14s.jpg'}, {'image_this_trial': 'stimuli/speaker_16s.jpg'}, {'image_this_trial': 'stimuli/headlamp_14s.jpg'}, {'image_this_trial': 'stimuli/hovercraft_13n.jpg'}, {'image_this_trial': 'stimuli/milkshake_17s_fg.jpg'}, {'image_this_trial': 'stimuli/iguana_20s.jpg'}, {'image_this_trial': 'stimuli/lion_25s_texture.jpg'}, {'image_this_trial': 'stimuli/guardrail_16n.jpg'}, {'image_this_trial': 'stimuli/iguana_20s_texture.jpg'}, {'image_this_trial': 'stimuli/oatmeal_16s_texture.jpg'}, {'image_this_trial': 'stimuli/shoe_14s.jpg'}, {'image_this_trial': 'stimuli/cotton_candy_13s_fg.jpg'}, {'image_this_trial': 'stimuli/bamboo_13s_texture.jpg'}, {'image_this_trial': 'stimuli/watch_13s_texture.jpg'}, {'image_this_trial': 'stimuli/cashew_15n_texture.jpg'}, {'image_this_trial': 'stimuli/fish_13s_texture.jpg'}, {'image_this_trial': 'stimuli/speaker_16s_texture.jpg'}, {'image_this_trial': 'stimuli/donut_15s.jpg'}, {'image_this_trial': 'stimuli/hairbrush_13s.jpg'}, {'image_this_trial': 'stimuli/milkshake_17s.jpg'}, {'image_this_trial': 'stimuli/thumbtack_13s.jpg'}, {'image_this_trial': 'stimuli/horse_17s_texture.jpg'}, {'image_this_trial': 'stimuli/waffle_iron_13s_texture.jpg'}, {'image_this_trial': 'stimuli/boa_13s.jpg'}, {'image_this_trial': 'stimuli/bobsled_14s_texture.jpg'}, {'image_this_trial': 'stimuli/closet_13s_fg.jpg'}, {'image_this_trial': 'stimuli/blowtorch_13n.jpg'}, {'image_this_trial': 'stimuli/stiletto_15s_texture.jpg'}, {'image_this_trial': 'stimuli/cheetah_13n.jpg'}, {'image_this_trial': 'stimuli/mosquito_15n_fg.jpg'}, {'image_this_trial': 'stimuli/eggbeater_15s_fg.jpg'}, {'image_this_trial': 'stimuli/bell_14n_texture.jpg'}, {'image_this_trial': 'stimuli/stiletto_15s_fg.jpg'}, {'image_this_trial': 'stimuli/bassinet_13s.jpg'}, {'image_this_trial': 'stimuli/pie_15s_texture.jpg'}, {'image_this_trial': 'stimuli/bee_25s_fg.jpg'}, {'image_this_trial': 'stimuli/taillight_13s.jpg'}, {'image_this_trial': 'stimuli/footprint_15s_texture.jpg'}, {'image_this_trial': 'stimuli/blind_19s_texture.jpg'}, {'image_this_trial': 'stimuli/beer_14s.jpg'}, {'image_this_trial': 'stimuli/horse_17s_fg.jpg'}, {'image_this_trial': 'stimuli/tattoo_18s_texture.jpg'}, {'image_this_trial': 'stimuli/beachball_16s.jpg'}, {'image_this_trial': 'stimuli/floss_13s_fg.jpg'}, {'image_this_trial': 'stimuli/guacamole_18s.jpg'}, {'image_this_trial': 'stimuli/bell_14n.jpg'}, {'image_this_trial': 'stimuli/pear_13s.jpg'}, {'image_this_trial': 'stimuli/hula_hoop_16s_fg.jpg'}, {'image_this_trial': 'stimuli/television_14n_texture.jpg'}, {'image_this_trial': 'stimuli/tomato_13n 2.jpg'}, {'image_this_trial': 'stimuli/suspenders_14s_fg.jpg'}, {'image_this_trial': 'stimuli/bean_13s_fg.jpg'}, {'image_this_trial': 'stimuli/bulldozer_22n_fg.jpg'}, {'image_this_trial': 'stimuli/sink_13n_texture.jpg'}, {'image_this_trial': 'stimuli/streetlight_13s_texture.jpg'}, {'image_this_trial': 'stimuli/tamale_16s_texture.jpg'}, {'image_this_trial': 'stimuli/eggbeater_15s_texture.jpg'}, {'image_this_trial': 'stimuli/bulldozer_22n_texture.jpg'}, {'image_this_trial': 'stimuli/platypus_13s_texture.jpg'}, {'image_this_trial': 'stimuli/meat_13s_fg.jpg'}, {'image_this_trial': 'stimuli/hairbrush_13s_fg.jpg'}, {'image_this_trial': 'stimuli/cashew_15n.jpg'}, {'image_this_trial': 'stimuli/beachball_16s_texture.jpg'}, {'image_this_trial': 'stimuli/kimono_14s_texture.jpg'}, {'image_this_trial': 'stimuli/sim_card_13s_fg.jpg'}, {'image_this_trial': 'stimuli/cucumber_13s_fg.jpg'}, {'image_this_trial': 'stimuli/hippopotamus_16s_fg.jpg'}, {'image_this_trial': 'stimuli/cymbal_15s.jpg'}, {'image_this_trial': 'stimuli/kimono_14s_fg.jpg'}, {'image_this_trial': 'stimuli/trowel_17s.jpg'}, {'image_this_trial': 'stimuli/lasagna_13s_texture.jpg'}, {'image_this_trial': 'stimuli/ashtray_14n_texture.jpg'}, {'image_this_trial': 'stimuli/wasp_15n_fg.jpg'}, {'image_this_trial': 'stimuli/treadmill_16n_fg.jpg'}, {'image_this_trial': 'stimuli/flower_17s_fg.jpg'}, {'image_this_trial': 'stimuli/jar_14s_texture.jpg'}, {'image_this_trial': 'stimuli/toothpick_15n.jpg'}, {'image_this_trial': 'stimuli/dough_19s_fg.jpg'}, {'image_this_trial': 'stimuli/shredder_13s.jpg'}, {'image_this_trial': 'stimuli/okra_13n_texture.jpg'}, {'image_this_trial': 'stimuli/mosquito_net_13s.jpg'}, {'image_this_trial': 'stimuli/couch_22s_texture.jpg'}, {'image_this_trial': 'stimuli/avocado_16s_texture.jpg'}, {'image_this_trial': 'stimuli/speaker_16s_fg.jpg'}, {'image_this_trial': 'stimuli/jar_14s_fg.jpg'}, {'image_this_trial': 'stimuli/bullet_13n_fg.jpg'}, {'image_this_trial': 'stimuli/vase_19n_texture.jpg'}, {'image_this_trial': 'stimuli/spoon_13n_texture.jpg'}, {'image_this_trial': 'stimuli/alligator_14n_texture.jpg'}, {'image_this_trial': 'stimuli/taillight_13s_fg.jpg'}, {'image_this_trial': 'stimuli/microscope_14n.jpg'}, {'image_this_trial': 'stimuli/fish_13s_fg.jpg'}, {'image_this_trial': 'stimuli/bamboo_13s.jpg'}, {'image_this_trial': 'stimuli/crayon_15s.jpg'}, {'image_this_trial': 'stimuli/clipboard_14s_fg.jpg'}, {'image_this_trial': 'stimuli/cheese_14n.jpg'}, {'image_this_trial': 'stimuli/stalagmite_14s_fg.jpg'}, {'image_this_trial': 'stimuli/wig_13s_fg.jpg'}, {'image_this_trial': 'stimuli/telescope_13n_fg.jpg'}, {'image_this_trial': 'stimuli/axe_14n_texture.jpg'}, {'image_this_trial': 'stimuli/lemonade_14s.jpg'}, {'image_this_trial': 'stimuli/bamboo_13s_fg.jpg'}, {'image_this_trial': 'stimuli/axe_14n.jpg'}, {'image_this_trial': 'stimuli/turtle_16n_texture.jpg'}, {'image_this_trial': 'stimuli/meatball_15s_texture.jpg'}, {'image_this_trial': 'stimuli/clipboard_14s.jpg'}]" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="stimuli/conditions.xlsx" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="num"/>
+      <Param name="isTrials" updates="None" val="True" valType="bool"/>
+      <Param name="loopType" updates="None" val="random" valType="str"/>
+      <Param name="nReps" updates="None" val="1" valType="num"/>
+      <Param name="name" updates="None" val="trials" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="trial"/>
+    <LoopTerminator name="trials"/>
+    <Routine name="any_not_displayed"/>
+    <LoopInitiator loopType="TrialHandler" name="not_displayed_loop">
+      <Param name="Selected rows" updates="None" val="" valType="str"/>
+      <Param name="conditions" updates="None" val="None" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="num"/>
+      <Param name="isTrials" updates="None" val="True" valType="bool"/>
+      <Param name="loopType" updates="None" val="random" valType="str"/>
+      <Param name="nReps" updates="None" val="len(not_displayed)" valType="num"/>
+      <Param name="name" updates="None" val="not_displayed_loop" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="not_displayed_trial"/>
+    <LoopTerminator name="not_displayed_loop"/>
+    <LoopTerminator name="block"/>
+    <Routine name="longerBreak"/>
+    <LoopTerminator name="resetSampleList"/>
+    <Routine name="goodbyeScreen"/>
+  </Flow>
+</PsychoPy2experiment>

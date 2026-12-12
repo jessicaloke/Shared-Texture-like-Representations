@@ -22,7 +22,7 @@ The archived EEG decoder pools all trials for the seeded 70/30 split. The figure
 
 ## Figures
 
-The local archive holds the assembled Figure 1 in `figures/Figure_1.pdf` and a separate `TUX20_plot_ERPs.ipynb` notebook. The numbered plotting entry points cover Figures 2–4 and S1–S5. Extract the fitted result archives at the data root before plotting. For example, extracting `model_fits.tar.gz` creates `model_fits/alexnet/seed_number-7/`. The first notebook cell exposes the input fit directory where applicable. Set `DECODING_FILE` to select a regenerated decoding array. Figures are saved in `derivatives/figures/`.
+The local archive holds the assembled Figure 1 in `figures/Figure_1.pdf` and a separate `TUX20_plot_ERPs.ipynb` notebook. The numbered plotting entry points cover Figures 2–4 and S1–S5. The notebooks read fits from `model_fits/alexnet/seed_number-7/` and similar paths at the data root; the archived fit archives named below are not public. The first notebook cell exposes the input fit directory where applicable. Set `DECODING_FILE` to select a regenerated decoding array. Figures are saved in `derivatives/figures/`.
 
 | Figure | Archived source | Additional input or identifying output |
 | --- | --- | --- |
